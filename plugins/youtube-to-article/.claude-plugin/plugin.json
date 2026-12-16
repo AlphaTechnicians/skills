@@ -1,0 +1,8 @@
+{
+  "name": "youtube-to-article",
+  "description": "Turn a YouTube video into a long-form article with timestamped screenshots and code demos.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AlphaTechnicians"
+  }
+}
