@@ -1,0 +1,12 @@
+{
+  "name": "alphatechnicians",
+  "description": "Public, shared skills from AlphaTechnicians. One plugin per skill.",
+  "owner": { "name": "AlphaTechnicians" },
+  "plugins": [
+    {
+      "name": "youtube-to-article",
+      "source": "./plugins/youtube-to-article",
+      "description": "Turn a YouTube video into a long-form article with timestamped screenshots and code demos."
+    }
+  ]
+}
