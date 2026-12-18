@@ -16,6 +16,10 @@ Public skills for Claude Code and other coding agents, laid out as a **Home Repo
 5. **Need a local tweak?** Write `.agents/overrides/<skill>.md` in that project (see [`examples/my-project`](./examples/my-project/.agents/overrides/youtube-to-article.md)). Shared skills stay read-only; git keeps the audit trail.
 6. **Same tweak in three projects?** Promote it into the shared skill on purpose.
 
+## Prompts
+
+Copy-paste prompts from our articles live in [`prompts/`](./prompts/).
+
 ## Install
 
 Claude Code:
